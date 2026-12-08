@@ -3,7 +3,7 @@ pipeline{
     stages{
         stage('github validation new'){
           steps{
-                 git url: 'https://github.com/akshu20791/addressbook-cicd-project'
+                 git url: 'https://github.com/abhay987kumar/addressbook-cicd-project'
           }
         }
         stage('compiling the code'){
@@ -28,7 +28,7 @@ pipeline{
         }
         stage("deploy the project on tomcat"){
             steps{
-                sh "sudo mv /var/lib/jenkins/workspace/pipeline/target/addressbook.war /home/ubuntu/apache-tomcat-8.5.100/webapps/"
+                sh "sudo mv /var/lib/jenkins/workspace/Automation/target/addressbook.war /home/abhay/apache-tomcat-9.0.122/webapps/"
             }
         }
     }
