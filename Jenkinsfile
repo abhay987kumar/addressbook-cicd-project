@@ -53,7 +53,7 @@ pipeline {
     post {
         success {
             echo 'CI/CD Pipeline completed successfully!'
-            echo 'PetClinic URL: http://192.168.1.132:8090/addressbook/'
+            echo 'PetClinic URL: http://192.168.1.132:9090/addressbook/'
         }
 
         failure {
